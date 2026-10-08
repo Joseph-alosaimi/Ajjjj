@@ -9,6 +9,7 @@
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
     <!--
         WRITE_EXTERNAL_STORAGE مطلوب فقط على أندرويد 9 (API 28) فأقل، لكتابة ملفات
         التصدير مباشرة عبر File API في المجلد العام Download/Lawyer/exports.
@@ -143,6 +144,5 @@
             </intent-filter>
         </receiver>
     </application>
-<uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
 
 </manifest>
