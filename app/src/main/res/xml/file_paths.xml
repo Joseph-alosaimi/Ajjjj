@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- ملفات التصدير المؤقتة فقط (PDF/Excel) — المسار الوحيد المطلوب من files/cache الخاص -->
+    <cache-path name="exports" path="exports/" />
+    <!-- مرفقات مستعادة من نسخة احتياطية؛ لا يُكشف جذر filesDir (قاعدة البيانات وكاش الموسوعات) -->
+    <files-path name="restored_attachments" path="restored_attachments/" />
+    <!-- مسار المجلد العام Download/Lawyer، يُستخدم فقط على أندرويد 9 (API 28) فأقل
+         عند الكتابة المباشرة عبر File API (قبل توفر MediaStore الحديثة) -->
+    <external-path name="lawyer_downloads" path="Download/Lawyer/" />
+    <!-- مسار التخزين الخاص بالتطبيق للطوارئ والاحتياط -->
+    <external-files-path name="external_files" path="." />
+    <!-- مسار ملفات مشاركة الشطرنج -->
+    <files-path name="myshared" path="shared/" />
+</paths>

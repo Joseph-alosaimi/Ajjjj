@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    إصلاح 14: قواعد النسخ الاحتياطي التلقائي (Android 11 وأقل — fullBackupContent).
+    تُستثنى قواعد بيانات القضايا/الموكلين/الملاحظات وملفات الإعدادات والمرفقات
+    المستعادة من نسخ Google/ADB لأنها تحوي بيانات حساسة؛ النسخ الاحتياطي الآمن
+    يتم من داخل التطبيق (JSON/ZIP) بإرادة المستخدم.
+-->
+<full-backup-content>
+    <exclude domain="database" path="law_office.db" />
+    <exclude domain="database" path="law_office.db-wal" />
+    <exclude domain="database" path="law_office.db-shm" />
+    <exclude domain="database" path="law_office.db-journal" />
+    <exclude domain="database" path="notes_database" />
+    <exclude domain="database" path="notes_database-wal" />
+    <exclude domain="database" path="notes_database-shm" />
+    <exclude domain="database" path="notes_database-journal" />
+    <exclude domain="file" path="datastore/" />
+    <exclude domain="file" path="restored_attachments/" />
+    <exclude domain="file" path="lawyer_logo.png" />
+    <exclude domain="sharedpref" path="scheduled_alerts_registry.xml" />
+</full-backup-content>

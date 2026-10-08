@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===================== الثيم الرئيسي الموحّد للتطبيق =====================
+         دمج الثيمات الفرعية: كانت صفحات «الملاحظات» و«القرآن الكريم» و«الأحاديث»
+         تستعمل ثيمات مستقلة (Theme.MyApplication / Theme.QuranHadith) بخلفيات
+         وألوان شريط حالة مختلفة، فكان مظهر النوافذ يتبدّل بين الصفحات.
+         الآن جميع صفحات التطبيق تستعمل هذا الثيم الواحد، مع الحفاظ على كل
+         خصائص الثيمات الفرعية السابقة: خلفية داكنة تمنع الوميض الأبيض عند الفتح،
+         شريط حالة داكن بأيقونات بيضاء، ومنع الوضع الداكن القسري من النظام. -->
+    <style name="Theme.Ajnedh" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/splash_office_background</item>
+        <item name="android:colorBackground">@color/splash_office_background</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <!-- منقول من ثيم صفحتي القرآن والأحاديث: منع تحويل الألوان قسريًا -->
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+    <!-- إصلاح 3.4: ثيم إقلاع يطابق هوية التطبيق (كحلي داكن) ويمنع وميض الخلفية
+         الفاتحة الذي كانت تسببه سمة Material.Light قبل أن يرسم Compose واجهته.
+         أصبح الآن امتدادًا للثيم الرئيسي الموحّد بدل تكرار قيمه. -->
+    <style name="Theme.Ajnedh.Splash" parent="Theme.Ajnedh" />
+
+    <!-- ثيم نافذة الملاحظة السريعة (من الإشعار الدائم).
+         نافذة شفافة بملء الشاشة تمنع ارتجاج واهتزاز النافذة العائمة،
+         وتُظهر بطاقة النموذج في المنتصف بنفس خصائص نافذة الأعمال الإدارية FormSheet. -->
+    <style name="Theme.QuickNoteDialog" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

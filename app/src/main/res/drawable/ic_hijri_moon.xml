@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- هلال بسيط يرمز للتاريخ الهجري -->
+    <path
+        android:pathData="M20.354,15.354A9,9 0 0,1 8.646,3.646 9.003,9.003 0 0,0 12,21 9.003,9.003 0 0,0 20.354,15.354Z"
+        android:fillColor="#F5C518"/>
+</vector>

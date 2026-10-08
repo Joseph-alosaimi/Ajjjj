@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!--
+        WRITE_EXTERNAL_STORAGE مطلوب فقط على أندرويد 9 (API 28) فأقل، لكتابة ملفات
+        التصدير مباشرة عبر File API في المجلد العام Download/Lawyer/exports.
+        على أندرويد 10 فأحدث تُستخدم MediaStore التي لا تتطلب أي إذن تخزين إطلاقًا.
+        لم يُعد هناك حاجة لإذن READ_EXTERNAL_STORAGE أو MANAGE_EXTERNAL_STORAGE
+        (الوصول لجميع الملفات) لأن المرفقات تُستخدم من روابطها الأصلية مباشرة
+        دون أي نسخ لها.
+    -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+
+    <!-- أذونات صفحة «القرآن الكريم» المدموجة: خدمة تشغيل التلاوات في المقدمة -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+
+
+    <application
+        android:name=".MainApplication"
+        android:allowBackup="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:largeHeap="true"
+        android:hardwareAccelerated="true"
+        android:requestLegacyExternalStorage="true"
+        android:label="@string/launcher_label"
+        android:localeConfig="@xml/locales_config"
+        android:supportsRtl="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/Theme.Ajnedh.Splash">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <receiver android:name=".core.util.NotificationReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="com.josephlawyer.app.SESSION_NOTIFICATION" />
+                <action android:name="com.josephlawyer.app.ALERT_NOTIFICATION" />
+                <action android:name="com.josephlawyer.app.AUTOMATIC_BACKUP" />
+            </intent-filter>
+        </receiver>
+
+        <receiver android:name=".core.util.AutomaticBackupReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="com.josephlawyer.app.AUTOMATIC_BACKUP" />
+            </intent-filter>
+        </receiver>
+
+        <!-- مستقبل الإقلاع الموحّد (إصلاح 16 + 17): تنبيهات + نسخ احتياطي + الإشعار الدائم للملاحظات -->
+        <receiver android:name=".core.util.BootReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- مراقب دوري: إعادة إظهار الإشعار الدائم + ضمان/تعويض النسخة الاحتياطية اليومية -->
+        <receiver android:name=".core.util.KeepAliveReceiver" android:exported="false" />
+
+        <!--
+            ===================== صفحة «القرآن الكريم» و«الأحاديث» المدموجتان =====================
+            لا يوجد نشاط مستقل للمكتبة: القسمان يُعرضان داخل NavHost الرئيسي عبر
+            الدالة القابلة للتركيب com.josephlawyer.app.library.AppRoot (في LibraryAppRoot.kt).
+            أُزيل هنا إدخال <activity> لـ com.josephlawyer.app.library.MainActivity لأنه كان
+            يشير إلى صنف محذوف لم يعد له وجود في الكود.
+        -->
+
+        <!-- خدمة تشغيل التلاوات (Media3) الخاصة بصفحة القرآن الكريم -->
+        <service
+            android:name="com.josephlawyer.app.library.quran.playback.QuranPlaybackService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback">
+            <intent-filter>
+                <action android:name="androidx.media3.session.MediaSessionService" />
+            </intent-filter>
+        </service>
+
+        <!-- ===================== صفحة «الملاحظات» المدموجة داخل NavHost الرئيسي (إصلاح 1.2) ===================== -->
+
+        <!-- نافذة الملاحظة السريعة العائمة (من الإشعار الدائم دون فتح التطبيق) -->
+        <activity
+            android:name="com.josephlawyer.app.office.notes.ui.quicknote.QuickNoteActivity"
+            android:exported="false"
+            android:theme="@style/Theme.QuickNoteDialog"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:launchMode="singleInstance"
+            android:windowSoftInputMode="stateVisible|adjustResize" />
+
+        <!-- استعادة الإشعار الدائم للملاحظات بعد الإقلاع تتم عبر .core.util.BootReceiver الموحّد (إصلاح 17) -->
+
+        <!-- مستقبل تحديث التاريخ اليومي (منتصف الليل وتغيّرات الوقت) للملاحظات -->
+        <receiver
+            android:name="com.josephlawyer.app.office.notes.receiver.MidnightAlarmReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.DATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIME_CHANGED" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="com.josephlawyer.app.office.notes.ACTION_MIDNIGHT_UPDATE" />
+            </intent-filter>
+        </receiver>
+
+        <!-- مستقبل زر «إخفاء» في الإشعار الدائم للملاحظات -->
+        <receiver
+            android:name="com.josephlawyer.app.office.notes.receiver.HideNotificationReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.josephlawyer.app.office.notes.ACTION_HIDE_NOTIFICATION" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>

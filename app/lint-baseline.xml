@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  خط أساس Lint (إصلاح 9.3).
+  لتحديثه بعد بناء: ./gradlew :app:updateLintBaseline
+  المشاكل الجديدة خارج هذا الملف تُفشل البناء (abortOnError=true).
+-->
+<issues format="6" by="lint 8.10.1" client="gradle" dependencies="false" name="AGP (8.10.1)" variant="all" version="8.10.1">
+
+</issues>

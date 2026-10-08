@@ -1,0 +1,8 @@
+{
+  "name": "أجندة المحامي",
+  "description": "تطبيق إدارة أعمال المحاماة والقضايا والجلسات والتنبيهات والمكتبة القانونية والملاحظات مع لعبة الشطرنج",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

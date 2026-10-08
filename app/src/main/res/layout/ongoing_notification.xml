@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- العرض المطوي (Collapsed): مضغوط بسطر واحد — لا التفاف إطلاقًا.
+     - خط الأزرار 9sp بدل 11sp، وحشوة 2dp بدل 4dp لتتسع 4 تسميات جنبًا إلى جنب.
+     - singleLine + lines=1 + maxLines=1 + ellipsize=end تضمن سطرًا واحدًا حتى مع تكبير خط النظام.
+     - includeFontPadding=false لتوفير الارتفاع العمودي في الشريط المطوي. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="rtl"
+    android:orientation="vertical"
+    android:paddingStart="4dp"
+    android:paddingTop="4dp"
+    android:paddingEnd="4dp"
+    android:paddingBottom="2dp">
+
+    <TextView
+        android:id="@+id/ongoing_notification_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:includeFontPadding="false"
+        android:lines="1"
+        android:maxLines="1"
+        android:scrollHorizontally="true"
+        android:singleLine="true"
+        android:textColor="#FF212121"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="rtl"
+        android:orientation="horizontal"
+        android:paddingTop="2dp">
+
+        <TextView
+            android:id="@+id/ongoing_action_quick_note"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:lines="1"
+            android:maxLines="1"
+            android:paddingStart="1dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="1dp"
+            android:paddingBottom="3dp"
+            android:scrollHorizontally="true"
+            android:singleLine="true"
+            android:textColor="#FF1565C0"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/ongoing_action_open_notes"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:lines="1"
+            android:maxLines="1"
+            android:paddingStart="1dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="1dp"
+            android:paddingBottom="3dp"
+            android:scrollHorizontally="true"
+            android:singleLine="true"
+            android:textColor="#FF1565C0"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/ongoing_action_open_app"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:lines="1"
+            android:maxLines="1"
+            android:paddingStart="1dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="1dp"
+            android:paddingBottom="3dp"
+            android:scrollHorizontally="true"
+            android:singleLine="true"
+            android:textColor="#FF1565C0"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/ongoing_action_hide"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="?android:attr/selectableItemBackground"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:lines="1"
+            android:maxLines="1"
+            android:paddingStart="1dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="1dp"
+            android:paddingBottom="3dp"
+            android:scrollHorizontally="true"
+            android:singleLine="true"
+            android:textColor="#FF1565C0"
+            android:textSize="9sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>
