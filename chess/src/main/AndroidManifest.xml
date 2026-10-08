@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <supports-screens android:largeScreens="true"
+                      android:anyDensity="true" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <!-- Needed on Android 11+ to discover external chess engine APKs
+         that declare the Open Exchange (OEX) intent filter. -->
+    <queries>
+        <intent>
+            <action android:name="intent.chess.provider.ENGINE" />
+        </intent>
+    </queries>
+
+    <application>
+        <activity android:name="org.petero.droidfish.DroidFish"
+                  android:label="@string/chess_app_name"
+                  android:theme="@style/MainActivityTheme"
+                  android:exported="true"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:mimeType="application/x-chess-pgn" />
+                <data android:mimeType="application/vnd.chess-pgn" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/x-chess-pgn" />
+                <data android:scheme="file" android:host="*" android:pathPattern=".*\\.pgn" />
+                <data android:scheme="file" android:host="*" android:pathPattern=".*\\..*\\.pgn" />
+                <data android:scheme="file" android:host="*" android:pathPattern=".*\\..*\\..*\\.pgn" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+                <data android:scheme="file" android:host="*" android:pathPattern=".*\\.pgn" />
+                <data android:scheme="file" android:host="*" android:pathPattern=".*\\..*\\.pgn" />
+                <data android:scheme="file" android:host="*" android:pathPattern=".*\\..*\\..*\\.pgn" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/x-chess-pgn" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/x-chess-fen" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/x-chess-fen" />
+            </intent-filter>
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.Preferences"
+                  android:label="@string/preferences"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.EditBoard"
+                  android:label="@string/edit_board"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.EditPGNLoad"
+                  android:label="@string/load_game_title"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.EditPGNSave"
+                  android:label="@string/save_game_title"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.LoadScid"
+                  android:label="@string/load_scid_game_title"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.LoadFEN"
+                  android:label="@string/load_fen_title"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.CPUWarning"
+                  android:label="@string/cpu_warning_title">
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.EditOptions"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.NetworkEngineConfig"
+                  android:label="@string/net_config_title"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.ResourceDownloadsActivity"
+                  android:label="@string/resource_downloads_title"
+                  android:exported="false"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+        </activity>
+        <activity android:name="org.petero.droidfish.activities.OpeningExplorerActivity"
+                  android:label="@string/opening_explorer_title"
+                  android:exported="false"
+                  android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|smallestScreenSize">
+        </activity>
+    </application>
+</manifest>

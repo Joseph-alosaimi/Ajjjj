@@ -1,0 +1,288 @@
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></meta>
+  </head>
+  <body>
+
+<h2>حول البرنامج</h2>
+<p>
+  <i>DroidFish</i> واجهة رسومية للشطرنج غنية بالمزايا، مدمجة مع محرك الشطرنج
+  القوي جدًا <i>Stockfish</i>.
+</p>
+
+<p>
+  الدليل الكامل متاح <a href="https://github.com/peterosterlund2/droidfish/blob/master/README.md">هنا (html)</a> و<a href="https://github.com/peterosterlund2/droidfish/raw/master/doc/droidfish_manual.pdf">هنا (pdf)</a>.
+</p>
+
+<h3>المزايا</h3>
+<ul>
+  <li>كتاب افتتاحيات</li>
+  <li>تراجع/إعادة غير محدودين</li>
+  <li>نسخ/لصق من وإلى الحافظة</li>
+  <li>وضع التحليل</li>
+  <li>وضع لاعبَين</li>
+  <li>وضع الحاسوب ضد الحاسوب</li>
+  <li>إعداد الأوضاع</li>
+  <li>دعم واسع لملفات PGN</li>
+  <li>قوة لعب قابلة للضبط</li>
+  <li>محركات UCI من أطراف خارجية</li>
+  <li>جداول نهايات Gaviota</li>
+  <li>جداول نهايات Syzygy</li>
+</ul>
+
+<h3>تلميحات</h3>
+<ul>
+  <li>
+    اضغط مطولًا على أزرار الوضع/اليسار/اليمين للحصول على أوامر إضافية.
+  </li>
+  <li>
+    عند إعادة تشغيل مباراة، غيّر وضع اللعب إلى <i>تحرير/إعادة تشغيل المباراة</i>
+    لتتمكن من التراجع/الإعادة نصف نقلة في كل مرة.
+  </li>
+</ul>
+
+<h3>كتب الافتتاحيات</h3>
+<p>
+  يحتوي DroidFish على كتاب افتتاحيات داخلي صغير. إذا أردت استخدام
+  كتاب أكبر، يمكنك ضبط DroidFish لاستخدام ملفات كتب خارجية بصيغة <i>Polyglot</i>
+  أو <i>CTG</i> أو <i>ABK</i>:
+</p>
+<ol>
+  <li>
+    انسخ ملف كتاب polyglot واحدًا أو أكثر إلى المجلد <i>DroidFish/book</i> على بطاقة SD.
+    يجب أن يكون امتداد كتب Polyglot هو <i>.bin</i>.
+    <b>ملاحظة!</b> نظام ملفات Android حساس لحالة الأحرف، لذا يجب أن يكون الامتداد <i>.bin</i> وليس <i>.Bin</i> أو <i>.BIN</i>.
+  </li>
+  <li>
+    انسخ ملف كتاب CTG واحدًا أو أكثر إلى المجلد <i>DroidFish/book</i>.
+    يتكون كتاب CTG من ثلاثة ملفات بالامتدادات <i>.ctg</i> و<i>.ctb</i> و<i>.cto</i>.
+    يجب نسخ الملفات الثلاثة جميعها.
+  </li>
+  <li>
+    انسخ ملف كتاب ABK (Arena) واحدًا أو أكثر إلى المجلد <i>DroidFish/book</i>.
+    تستخدم كتب ABK ملفًا واحدًا بامتداد <i>.abk</i>.
+  </li>
+  <li>
+    من قائمة البرنامج، فعّل وظيفة <i>اختيار كتاب الافتتاحيات</i>.
+  </li>
+  <li>
+    اختر ملف كتاب الافتتاحيات الذي تريد استخدامه.
+  </li>
+</ol>
+
+<h3>ملفات PGN</h3>
+<p>
+  يستطيع DroidFish تحميل المباريات من ملفات PGN.
+</p>
+<ol>
+  <li>
+    انسخ ملف PGN واحدًا أو أكثر إلى المجلد <i>DroidFish/pgn</i> على بطاقة SD.
+  </li>
+  <li>
+    اضغط مطولًا على رقعة الشطرنج واختر <i>تحميل مباراة من ملف PGN</i>.
+  </li>
+  <li>
+    اختر الملف، ثم المباراة التي تريد تحميلها من داخل الملف.
+  </li>
+</ol>
+<p>
+  لتحرير ترويسات المباراة مثل أسماء اللاعبين، اضغط مطولًا على قائمة النقلات واختر
+  <i>تحرير الترويسات</i>. لتحرير التعليقات على نقلة، اضغط مطولًا على قائمة النقلات
+  واختر <i>تحرير التعليقات</i>.
+</p>
+<p>
+  لحفظ المباراة المحررة، اضغط مطولًا على رقعة الشطرنج واختر <i>حفظ المباراة في
+    ملف PGN</i>. اختر الملف المراد الحفظ فيه، ثم اختر الموضع داخل الملف
+  الذي ستُحفظ فيه المباراة الجديدة.
+</p>
+<p>
+  <b>ملاحظة!</b> إذا كان <a href="http://play.google.com/store/apps/details?id=org.openintents.filemanager">OI File Manager</a> مثبتًا، فيمكن استخدام أي مجلد لتحميل/حفظ المباريات.
+</p>
+<p>
+  لإضافة تحليل الحاسوب إلى شجرة المباراة، اضغط مطولًا على معلومات التحليل أثناء تفكير الحاسوب واختر <i>إضافة التحليل</i>.
+  يُضاف الخط الرئيسي الحالي كتفريع في شجرة المباراة.
+</p>
+<p>
+  في وضع التحليل، يمكن إضافة نقلات فارغة إلى شجرة المباراة. انتبه مع ذلك إلى
+  أن النقلات الفارغة غير مدرجة في معيار PGN وقد لا تعمل في برامج الشطرنج الأخرى
+  التي تقرأ ملفات PGN.
+</p>
+
+<h3>ملفات Scid</h3>
+<p>
+  إذا كان <a href="http://play.google.com/store/apps/details?id=org.scid.android">Scid on the go</a> مثبتًا، يمكنك قراءة ملفات قواعد بيانات Scid مباشرة من DroidFish.
+  اضغط مطولًا على رقعة الشطرنج واختر <i>تحميل مباراة من ملف Scid</i>.
+</p>
+
+<h3>ملفات FEN/EPD</h3>
+<p>
+  يستطيع DroidFish تحميل الأوضاع من ملفات FEN/EPD.
+</p>
+<ol>
+  <li>
+    انسخ ملف FEN/EPD واحدًا أو أكثر إلى المجلد <i>DroidFish/epd</i> على بطاقة SD.
+  </li>
+  <li>
+    اضغط مطولًا على رقعة الشطرنج واختر <i>تحميل وضع من ملف</i>.
+  </li>
+  <li>
+    اختر الملف، ثم الوضع الذي تريد تحميله من داخل الملف.
+  </li>
+</ol>
+
+<p>
+  يمكنك أيضًا تحميل الأوضاع من برامج خارجية، مثل <a href="http://play.google.com/store/apps/details?id=com.kgroth.chessocr">ChessOcr</a> (غير مجاني)، الذي يتيح لك استخدام الكاميرا لالتقاط صورة لمخطط شطرنج وإعداد الوضع تلقائيًا في DroidFish.
+</p>
+<ol>
+  <li>
+    اضغط مطولًا على رقعة الشطرنج واختر <i>استرداد الوضع</i>.
+  </li>
+  <li>
+    اتبع التعليمات في البرنامج الخارجي.
+  </li>
+</ol>
+
+<h3>محركات UCI</h3>
+<p>
+  يستطيع DroidFish استخدام محركات UCI من أطراف خارجية.
+</p>
+<ol>
+  <li>
+    انسخ ملفًا تنفيذيًا واحدًا أو أكثر لمحركات UCI إلى المجلد <i>DroidFish/uci</i> على بطاقة SD.
+    <b>ملاحظة!</b> يجب أن تكون الملفات التنفيذية مُترجمة لنظام Android.
+  </li>
+  <li>
+    من قائمة البرنامج، اختر <i>إدارة محركات الشطرنج</i> ثم <i>اختيار محرك الشطرنج</i> واختر المحرك المراد استخدامه.
+  </li>
+</ol>
+
+<h3>محركات UCI على خادم بعيد</h3>
+<p>
+  يستطيع DroidFish استخدام محركات UCI التي تعمل على خادم بعيد.
+</p>
+<ol>
+  <li>
+    ثبّت برنامج خادم الشطرنج الشبكي على الحاسوب البعيد.
+    <ol>
+      <li>
+        لنظام Windows، ثبّت برنامج الخادم من صفحة <a href="http://hem.bredband.net/petero2b/droidfish/index.html">DroidFish</a>.
+      </li>
+      <li>
+        لنظام Linux، يمكن استخدام <tt>mini-inetd</tt> من الحزمة <tt>tcputils</tt>.
+      </li>
+    </ol>
+  </li>
+  <li>
+    اختر <i>إدارة محركات الشطرنج</i> من قائمة البرنامج، وأنشئ محركًا شبكيًا جديدًا وأدخل اسم المضيف ورقم المنفذ للمحرك البعيد.
+  </li>
+  <li>
+    من قائمة البرنامج، اختر <i>إدارة محركات الشطرنج</i> ثم <i>اختيار محرك الشطرنج</i> واختر المحرك المراد استخدامه.
+  </li>
+</ol>
+
+<h3>جداول نهايات Gaviota</h3>
+<p>
+  لاستخدام <a href="http://sites.google.com/site/gaviotachessengine/Home/endgame-tablebases-1">جداول نهايات Gaviota</a>:
+</p>
+<ol>
+  <li>
+    انسخ ملفات ‎.gtb.cp4 إلى المجلد <i>DroidFish/gtb</i> على بطاقة SD.
+  </li>
+  <li>
+    استخدم شاشة إعدادات <i>جداول النهايات</i> للتحكم في طريقة استخدام الجداول.
+  </li>
+</ol>
+
+<h3>جداول نهايات Syzygy</h3>
+<p>
+  لاستخدام <a href="https://www.chessprogramming.org/Syzygy_Bases">جداول نهايات Syzygy</a>:
+</p>
+<ol>
+  <li>
+    انسخ ملفات ‎.rtbw وملفات ‎.rtbz اختياريًا إلى المجلد <i>DroidFish/rtb</i> على بطاقة SD.
+  </li>
+  <li>
+    استخدم شاشة إعدادات <i>جداول النهايات</i> للتحكم في طريقة استخدام الجداول.
+  </li>
+</ol>
+
+<h3>الترخيص</h3>
+<p>
+  <a href="http://www.gnu.org/licenses/gpl.html">GNU GPL v3</a>.
+
+  الشيفرة المصدرية متاحة على <a href="https://github.com/peterosterlund2/droidfish">GitHub</a>.
+</p>
+
+<h3>المطورون</h3>
+<ul>
+  <li>
+    يطوّر <i>DroidFish</i> بيتر أوسترلوند (Peter Österlund).
+  </li>
+  <li>
+    يطوّر <i>Stockfish</i> كلٌّ من Tord Romstad وMarco Costalba وGary Linscott وJoona Kiiski.
+  </li>
+  <li>
+    تحسينات واجهة المستخدم بواسطة Aaro Korhonen.
+  </li>
+  <li>
+    واجهة برمجة الاستعلام في جداول Gaviota، حقوق النشر © 2010 Miguel A. Ballicora.
+    <ul>
+      <li>
+        ضغط LZMA بواسطة Igor Pavlov.
+      </li>
+      <li>
+        ضغط ZLIB، حقوق النشر © 1995-2005 Jean-loup Gailly وMark Adler.
+      </li>
+      <li>
+        ضغط LZF، حقوق النشر © 2000-2007 Marc Alexander Lehmann.
+      </li>
+    </ul>
+  </li>
+  <li>
+    مكتبة SVG من مشروع <a href="http://bigbadaboom.github.io/androidsvg/">androidsvg</a>.
+  </li>
+  <li>
+    قطع الشطرنج من مشروع <a href="http://www.pychess.org">PyChess</a>.
+  </li>
+  <li>
+    منتقي الألوان، حقوق النشر © 2010 Daniel Nilsson وحقوق النشر © 2011 Sergey Margaritov.
+  </li>
+  <li>
+    شيفرة واجهة محركات الشطرنج Open Exchange بواسطة Gerhard Kalab، <a href="http://www.apache.org/licenses/LICENSE-2.0">ترخيص Apache 2.0</a>.
+  </li>
+  <li>
+    شيفرة الاستعلام في جداول Syzygy، حقوق النشر © 2011-2013 Ronald de Man.
+  </li>
+  <li>
+    مكتبة <a href="https://github.com/worker8/TourGuide">TourGuide</a>، حقوق النشر © 2015 Tan Jun Rong.
+  </li>
+  <li>
+    مكتبة <a href="https://github.com/Tesla-Redux/android-floating-action-button">Floating action button</a>، حقوق النشر © 2014 str4d وJerzy Chalupski.
+  </li>
+  <li>
+    مكتبة <a href="https://github.com/google/cpu_features">cpu_features</a>، حقوق النشر © 2017 Google Inc.، <a href="http://www.apache.org/licenses/LICENSE-2.0">ترخيص Apache 2.0</a>.
+  </li>
+</ul>
+
+<h3>الترجمات</h3>
+<p>
+  تُدار الترجمات عبر <a href="http://crowdin.net/project/droidfish-android-chess-app">crowdin.net</a>.
+</p>
+<ul>
+  <li>الترجمة الألمانية بواسطة Uwe Walschus.</li>
+  <li>الترجمة الإسبانية بواسطة Amador Cuesta.</li>
+  <li>الترجمة الروسية بواسطة SWEN и dfuk (allBlackBerry).</li>
+  <li>الترجمة البرتغالية بواسطة C. R. Zamana.</li>
+  <li>الترجمة الفرنسية بواسطة Eric Weibel (Thanvillé).</li>
+  <li>الترجمة الإيطالية بواسطة Michele Carfora (suessola).</li>
+  <li>الترجمة الهولندية بواسطة David Pront.</li>
+  <li>الترجمة البولندية بواسطة Rafał Smyka.</li>
+  <li>الترجمة الأوكرانية بواسطة Mix Gerder وToru Hasegawa.</li>
+  <li>الترجمة البيلاروسية بواسطة Mix Gerder.</li>
+  <li>الترجمة الكورية بواسطة Hyobeom Ahn.</li>
+  <li>الترجمة التركية بواسطة Emrullah Ertürk.</li>
+  <li>الترجمة العربية مُضافة في هذا الإصدار.</li>
+</ul>
+
+  </body>
+</html>

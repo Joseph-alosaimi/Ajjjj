@@ -1,0 +1,792 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chess_app_name">الشطرنج</string>
+    <string name="app_name">DroidFish</string>
+    <string name="cpu_warning">\
+<b>استهلاك المعالج</b>\
+\
+إذا تركت DroidFish يعمل في الخلفية وكان <i>وضع اللعب</i> مضبوطًا على <i>التحليل</i> أو <i>الحاسوب ضد الحاسوب</i>، أو كان <i>وقت التفكير</i> مضبوطًا على قيمة كبيرة، أو كان <i>التفكير المسبق</i> مفعّلًا، فقد يستهلك DroidFish قدرًا كبيرًا من طاقة المعالج.\
+\
+إذا كنت تعمل على البطارية، فمن المستحسن تغيير الإعدادات لتوفير الطاقة، أو الخروج من <i>DroidFish</i> باستخدام زر الرجوع عندما لا تستخدم البرنامج فعليًا.
+    </string>
+    <string name="offer_draw">عرض التعادل</string>
+    <string name="queen">وزير</string>
+    <string name="rook">رخ</string>
+    <string name="bishop">فيل</string>
+    <string name="knight">حصان</string>
+    <string name="promote_pawn_to">ترقية البيدق إلى؟</string>
+    <string name="clipboard">الحافظة</string>
+    <string name="copy_game">نسخ المباراة إلى الحافظة</string>
+    <string name="copy_position">نسخ الوضع إلى الحافظة</string>
+    <string name="paste">لصق من الحافظة</string>
+    <string name="share_game">مشاركة المباراة</string>
+    <string name="share_text">مشاركة كنص</string>
+    <string name="share_image">مشاركة كصورة</string>
+    <string name="load_last_file">تحميل من آخر ملف</string>
+    <string name="load_game">تحميل مباراة من ملف PGN</string>
+    <string name="load_position">تحميل وضع من ملف</string>
+    <string name="load_scid_game">تحميل مباراة من ملف Scid</string>
+    <string name="load_del_game">تحميل المباراة المحذوفة</string>
+    <string name="save_game">حفظ المباراة في ملف PGN</string>
+    <string name="get_fen">استرداد الوضع</string>
+    <string name="repeat_last_move">تكرار آخر نقلة</string>
+    <string name="truncate_gametree">اقتطاع شجرة المباراة</string>
+    <string name="move_var_up">نقل التفريع لأعلى</string>
+    <string name="move_var_down">نقل التفريع لأسفل</string>
+    <string name="add_null_move">إضافة نقلة فارغة</string>
+    <string name="tools_menu">الأدوات</string>
+    <string name="load_save_menu">تحميل/حفظ المباراة</string>
+    <string name="goto_move">الانتقال إلى نقلة</string>
+    <string name="limit_strength">تحديد القوة</string>
+    <string name="set_engine_strength">ضبط قوة المحرك</string>
+    <string name="engine_cannot_reduce_strength">لا يستطيع المحرك تقليل قوة اللعب</string>
+    <string name="edit_randomization">تحرير العشوائية</string>
+    <string name="invalid_number_format">صيغة رقم غير صالحة</string>
+    <string name="side_to_move">الطرف صاحب النقلة</string>
+    <string name="clear_board">مسح الرقعة</string>
+    <string name="initial_position">الوضع الابتدائي</string>
+    <string name="castling_flags">حقوق التبييت</string>
+    <string name="en_passant_file">عمود الأخذ بالتجاوز</string>
+    <string name="move_counters">عدادات النقلات</string>
+    <string name="paste_position">لصق الوضع</string>
+    <string name="edit_board">تحرير الرقعة</string>
+    <string name="select_side_to_move_first">اختر الطرف الذي يبدأ النقلة</string>
+    <string name="white">الأبيض</string>
+    <string name="black">الأسود</string>
+    <string name="white_king_castle">تبييت قصير للأبيض</string>
+    <string name="white_queen_castle">تبييت طويل للأبيض</string>
+    <string name="black_king_castle">تبييت قصير للأسود</string>
+    <string name="black_queen_castle">تبييت طويل للأسود</string>
+    <string name="none">لا شيء</string>
+    <string name="select_en_passant_file">اختر عمود الأخذ بالتجاوز</string>
+    <string name="edit_move_counters">تحرير عدادات النقلات</string>
+    <string name="internal_book">&lt;الكتاب الداخلي&gt;</string>
+    <string name="eco_book">&lt;كتاب ECO&gt;</string>
+    <string name="no_book">&lt;بدون كتاب&gt;</string>
+    <string name="select_opening_book_file">اختر ملف كتاب الافتتاحيات</string>
+    <string name="select_chess_engine">اختيار محرك الشطرنج</string>
+    <string name="select_pgn_file">فتح ملف PGN</string>
+    <string name="select_pgn_file_save">حفظ في ملف PGN</string>
+    <string name="select_fen_file">فتح ملف FEN/EPD</string>
+    <string name="select_file">اختر ملفًا</string>
+    <string name="select_directory">اختر مجلدًا</string>
+    <string name="pgn_load">تحميل</string>
+    <string name="pgn_save">حفظ</string>
+    <string name="reading_pgn_file">جارٍ قراءة ملف PGN…</string>
+    <string name="reading_fen_file">جارٍ قراءة ملف FEN/EPD…</string>
+    <string name="reading_scid_file">جارٍ قراءة ملف Scid…</string>
+    <string name="new_file">&lt;ملف جديد&gt;</string>
+    <string name="new_engine">&lt;خادم جديد&gt;</string>
+    <string name="no_pgn_files">لم يُعثر على ملفات في المجلد DroidFish/pgn على بطاقة SD</string>
+    <string name="no_fen_files">لم يُعثر على ملفات في المجلد DroidFish/epd على بطاقة SD</string>
+    <string name="select_color_theme">اختيار سمة الألوان</string>
+    <string name="colortheme_original">الأصلية</string>
+    <string name="colortheme_xboard">XBoard</string>
+    <string name="colortheme_blue">أزرق</string>
+    <string name="colortheme_grey">رمادي</string>
+    <string name="colortheme_scid_default">Scid الافتراضية</string>
+    <string name="colortheme_scid_brown">Scid بني</string>
+    <string name="colortheme_scid_green">Scid أخضر</string>
+    <string name="select_game_mode">اختيار وضع اللعب</string>
+    <string name="edit_replay_game">تحرير/إعادة تشغيل المباراة</string>
+    <string name="analysis_mode">وضع التحليل</string>
+    <string name="play_white">اللعب بالأبيض</string>
+    <string name="play_black">اللعب بالأسود</string>
+    <string name="two_players">لاعبان</string>
+    <string name="comp_vs_comp">الحاسوب ضد الحاسوب</string>
+    <string name="analysis">التحليل</string>
+    <string name="edit_game">تحرير المباراة</string>
+    <string name="edit_headers">تحرير الترويسات</string>
+    <string name="edit_comments">تحرير التعليقات</string>
+    <string name="add_eco">إضافة اسم الافتتاحية</string>
+    <string name="go_back">رجوع</string>
+    <string name="go_forward">تقدّم</string>
+    <string name="goto_start_game">الانتقال إلى بداية المباراة</string>
+    <string name="goto_start_variation">الانتقال إلى بداية التفريع</string>
+    <string name="goto_prev_variation">الانتقال إلى التفريع السابق</string>
+    <string name="load_prev_game">تحميل المباراة السابقة</string>
+    <string name="goto_end_variation">الانتقال إلى نهاية التفريع</string>
+    <string name="goto_next_variation">الانتقال إلى التفريع التالي</string>
+    <string name="load_next_game">تحميل المباراة التالية</string>
+    <string name="auto_forward">تقدّم تلقائي</string>
+    <string name="auto_backward">رجوع تلقائي</string>
+    <string name="no_prev_game">لا توجد مباراة سابقة</string>
+    <string name="no_next_game">لا توجد مباراة تالية</string>
+    <string name="no_prev_fen">لا يوجد وضع سابق</string>
+    <string name="no_next_fen">لا يوجد وضع تالٍ</string>
+    <string name="select_action">اختر إجراءً</string>
+    <string name="flip_board">قلب الرقعة</string>
+    <string name="blind_mode">وضع اللعب المعصوب</string>
+    <string name="toggle_show_thinking">تبديل عرض التفكير</string>
+    <string name="toggle_book_hints">تبديل تلميحات الكتاب</string>
+    <string name="toggle_tb_hints">تبديل تلميحات جداول النهايات</string>
+    <string name="toggle_pgn_variations">تبديل التفريعات</string>
+    <string name="toggle_pgn_comments">تبديل التعليقات</string>
+    <string name="toggle_pgn_headers">تبديل الترويسات</string>
+    <string name="toggle_analysis">تبديل تحليل المحرك</string>
+    <string name="toggle_large_buttons">تبديل الأزرار الكبيرة</string>
+    <string name="toggle_blind_mode">تبديل وضع اللعب المعصوب</string>
+    <string name="toggle_arrows">تبديل الأسهم</string>
+    <string name="cancel">إلغاء</string>
+    <string name="reset">إعادة تعيين</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="move_number">رقم النقلة:</string>
+    <string name="filename">اسم الملف:</string>
+    <string name="halfmove">عداد أنصاف النقلات:</string>
+    <string name="fullmove">عداد النقلات الكاملة:</string>
+    <string name="filter_text">بحث…</string>
+    <string name="value_percent">القيمة (%):</string>
+    <string name="header_event">الحدث:</string>
+    <string name="header_site">المكان:</string>
+    <string name="header_date">التاريخ:</string>
+    <string name="header_round">الجولة:</string>
+    <string name="header_result">النتيجة:</string>
+    <string name="comment_before">قبل:</string>
+    <string name="comment_move">النقلة:</string>
+    <string name="comment_after">بعد:</string>
+    <string name="whites_move">نقلة الأبيض</string>
+    <string name="blacks_move">نقلة الأسود</string>
+    <string name="ponder">تفكير مسبق</string>
+    <string name="thinking">يفكر</string>
+    <string name="analyzing">يحلّل</string>
+    <string name="white_mate">انتهت المباراة، الأبيض يكسب بكش مات!</string>
+    <string name="black_mate">انتهت المباراة، الأسود يكسب بكش مات!</string>
+    <string name="stalemate">انتهت المباراة، تعادل بالمأزق (Pat)!</string>
+    <string name="draw_rep">انتهت المباراة، تعادل بالتكرار!</string>
+    <string name="draw_50">انتهت المباراة، تعادل بقاعدة الخمسين نقلة!</string>
+    <string name="draw_no_mate">انتهت المباراة، تعادل لاستحالة الكش مات!</string>
+    <string name="draw_agree">انتهت المباراة، تعادل بالاتفاق!</string>
+    <string name="resign_white">انتهت المباراة، الأبيض يستسلم!</string>
+    <string name="resign_black">انتهت المباراة، الأسود يستسلم!</string>
+    <string name="book">الكتاب:</string>
+    <string name="invalid_move">نقلة غير صالحة</string>
+    <string name="piece_can_not_be_moved">لا يمكن تحريك القطعة</string>
+    <string name="preferences">التفضيلات</string>
+    <string name="load_game_title">تحرير الملف / تحميل مباراة</string>
+    <string name="save_game_title">تحرير الملف / حفظ المباراة</string>
+    <string name="save_game_hint">اختر مباراة موجودة لتحديد موضع حفظ المباراة. اضغط مطولًا على مباراة موجودة لحذفها.</string>
+    <string name="load_scid_game_title">تحميل مباراة Scid</string>
+    <string name="load_fen_title">تحميل وضع</string>
+    <string name="cpu_warning_title">تحذير المعالج</string>
+    <string name="edit_options_title">خيارات UCI</string>
+    <string name="failed_to_read_pgn_data">تعذّرت قراءة بيانات PGN</string>
+    <string name="variation">تفريع:</string>
+    <string name="add_analysis">إضافة التحليل</string>
+    <string name="copy_to_clipboard">نسخ إلى الحافظة</string>
+    <string name="num_variations">عدد التفريعات</string>
+    <string name="hide_statistics">إخفاء الإحصائيات</string>
+    <string name="show_statistics">إظهار الإحصائيات</string>
+    <string name="show_whole_variations">إظهار التفريعات كاملة</string>
+    <string name="truncate_variations">اقتطاع التفريعات</string>
+    <string name="heavy_cpu_usage">استهلاك مرتفع للمعالج</string>
+    <string name="background_processing">المعالجة في الخلفية</string>
+    <string name="lot_cpu_power">يستهلك DroidFish قدرًا كبيرًا من طاقة المعالج</string>
+    <string name="delete">حذف</string>
+    <string name="delete_game">حذف المباراة؟</string>
+    <string name="delete_file">حذف الملف</string>
+    <string name="delete_file_question">حذف الملف؟</string>
+    <string name="delete_named_file">حذف الملف %s؟</string>
+    <string name="regexp_search">البحث بالتعابير النمطية</string>
+    <string name="game_saved">تم حفظ المباراة</string>
+    <string name="failed_to_save_game">تعذّر حفظ المباراة</string>
+    <string name="failed_to_delete_game">تعذّر حذف المباراة</string>
+    <string name="file_too_large">الملف كبير جدًا</string>
+    <string name="not_a_pgn_file">ليس ملف PGN</string>
+    <string name="save_game_question">حفظ المباراة؟</string>
+    <string name="before_selected">قبل المحدد</string>
+    <string name="after_selected">بعد المحدد</string>
+    <string name="replace_selected">استبدال المحدد</string>
+    <string name="engine">المحرك</string>
+    <string name="engine_name">اسم المحرك</string>
+    <string name="engine_name_in_use">اسم المحرك مستخدم</string>
+    <string name="slash_not_allowed">الحرف &#47; غير مسموح</string>
+    <string name="engine_error">خطأ في المحرك</string>
+    <string name="stockfish_engine">Stockfish 11</string>
+    <string name="cuckoochess_engine">CuckooChess</string>
+    <string name="select_engine">اختيار المحرك</string>
+    <string name="engine_options">خيارات المحرك</string>
+    <string name="set_engine_options">ضبط الخيارات</string>
+    <string name="configure_network_engine">إعداد الخادم الشبكي</string>
+    <string name="create_network_engine">خادم شبكي جديد</string>
+    <string name="delete_network_engine">حذف الخادم الشبكي؟</string>
+    <string name="host_name">المضيف / IP</string>
+    <string name="network_port">المنفذ</string>
+    <string name="network_engine">خادم شبكي</string>
+    <string name="failed_to_start_engine">تعذّر تشغيل المحرك</string>
+    <string name="tts_failed_to_init">تعذّرت تهيئة تحويل النص إلى كلام</string>
+    <string name="tts_data_missing">بيانات تحويل النص إلى كلام مفقودة</string>
+    <string name="tts_not_supported_for_lang">تحويل النص إلى كلام غير مدعوم لهذه اللغة</string>
+    <string name="engine_terminated">توقف المحرك</string>
+    <string name="uci_protocol_error">خطأ في بروتوكول UCI</string>
+    <string name="network_engine_config_error">خطأ في إعداد المحرك الشبكي</string>
+    <string name="invalid_network_port">منفذ شبكة غير صالح</string>
+    <string name="start_new_game">بدء مباراة جديدة؟</string>
+    <string name="strength_cuckoo_hint">استخدم محرك CuckooChess للحصول على قوة أقل.</string>
+    <string name="piece_names">ب ح ف ر و م</string>
+    <string name="highlight_last_move_title">تمييز آخر نقلة</string>
+    <string name="highlight_last_move_summary">رسم مستطيل حول آخر قطعة تحركت</string>
+    <string name="material_diff_title">إظهار فرق المادة</string>
+    <string name="material_diff_summary">يعرض عنوانًا فرعيًا إضافيًا للقطع المأسورة</string>
+    <string name="err_too_few_spaces">عدد المسافات قليل جدًا</string>
+    <string name="err_invalid_piece">قطعة غير صالحة</string>
+    <string name="err_invalid_side">طرف غير صالح</string>
+    <string name="err_invalid_castling_flags">حقوق تبييت غير صالحة</string>
+    <string name="err_invalid_en_passant_square">مربع أخذ بالتجاوز غير صالح</string>
+    <string name="err_white_num_kings">يجب أن يملك الأبيض ملكًا واحدًا بالضبط</string>
+    <string name="err_black_num_kings">يجب أن يملك الأسود ملكًا واحدًا بالضبط</string>
+    <string name="err_king_capture_possible">أسر الملك ممكن</string>
+    <string name="err_too_many_rows">عدد الصفوف كبير جدًا</string>
+    <string name="err_too_many_columns">عدد الأعمدة كبير جدًا</string>
+    <string name="err_pawn_on_first_last_rank">بيدق على الصف الأول/الأخير</string>
+    <string name="err_too_many_white_pieces">عدد القطع البيضاء كبير جدًا</string>
+    <string name="err_too_many_black_pieces">عدد القطع السوداء كبير جدًا</string>
+    <string name="option_new_game">مباراة جديدة</string>
+    <string name="option_file">ملف</string>
+    <string name="option_resign_game">الاستسلام</string>
+    <string name="option_edit_board">تحرير الرقعة</string>
+    <string name="option_settings">الإعدادات</string>
+    <string name="option_force_computer_move">إجبار الحاسوب على النقل</string>
+    <string name="option_draw">طلب/عرض/قبول التعادل</string>
+    <string name="option_select_book">اختيار كتاب الافتتاحيات</string>
+    <string name="option_manage_engines">إدارة محركات الشطرنج</string>
+    <string name="option_color_theme">ضبط سمة الألوان</string>
+    <string name="option_about">حول / مساعدة</string>
+    <string name="prefs_playing_options">خيارات اللعب</string>
+    <string name="prefs_playerName_title">اسم اللاعب</string>
+    <string name="prefs_playerName_summary">اسم اللاعب الافتراضي في المباريات الجديدة</string>
+    <string name="prefs_autoSwapSides_title">قلب الرقعة: تلقائي</string>
+    <string name="prefs_autoSwapSides_summary">قلب الرقعة تلقائيًا حسب الطرف صاحب النقلة</string>
+    <string name="prefs_playerNameFlip_title">قلب الرقعة: اللاعب</string>
+    <string name="prefs_playerNameFlip_summary">قلب الرقعة تلقائيًا حسب اسم اللاعب</string>
+    <string name="prefs_engine_settings">إعدادات المحرك</string>
+    <string name="prefs_ponderMode_title">التفكير المسبق</string>
+    <string name="prefs_ponderMode_summary">السماح للمحرك بالتفكير أثناء انتظار نقلة الخصم. تدعمه معظم المحركات.</string>
+    <string name="prefs_hash_title">جدول التجزئة</string>
+    <string name="prefs_hash_summary">حجم جدول التجزئة بالميغابايت</string>
+    <string name="prefs_time_control">التحكم بالوقت</string>
+    <string name="prefs_movesPerSession_title">النقلات</string>
+    <string name="prefs_movesPerSession_summary">عدد النقلات بين كل تحكم بالوقت وآخر</string>
+    <string name="prefs_timeControl_title">الوقت</string>
+    <string name="prefs_timeControl_summary">أقصى وقت تفكير بين كل تحكم بالوقت وآخر</string>
+    <string name="prefs_timeIncrement_title">الزيادة</string>
+    <string name="prefs_timeIncrement_summary">وقت تفكير إضافي لكل نقلة مكتملة</string>
+    <string name="prefs_autoDelay_title">تأخير النقل التلقائي</string>
+    <string name="prefs_autoDelay_summary">التأخير بين النقلات في وضع التقدم/الرجوع التلقائي</string>
+    <string name="prefs_hints">التلميحات</string>
+    <string name="prefs_showThinking_title">إظهار تفكير الحاسوب</string>
+    <string name="prefs_showThinking_summary">عرض معلومات خوارزمية الحاسوب أثناء البحث</string>
+    <string name="prefs_whiteBasedScores_title">تقييمات من منظور الأبيض</string>
+    <string name="prefs_whiteBasedScores_summary">قيم التحليل الموجبة في صالح الأبيض</string>
+    <string name="prefs_bookHints_title">إظهار تلميحات الكتاب</string>
+    <string name="prefs_bookHints_summary">عرض تلميحات نقلات كتاب الافتتاحيات للاعب البشري</string>
+    <string name="prefs_thinkingArrows_title">استخدام الأسهم</string>
+    <string name="prefs_thinkingArrows_summary">استخدام الأسهم لعرض النقلات على رقعة الشطرنج</string>
+    <string name="prefs_ecoHints_title">إظهار رموز ECO</string>
+    <string name="prefs_ecoHints_summary">إظهار تصنيف الافتتاحيات وفق \'موسوعة افتتاحيات الشطرنج\'</string>
+    <string name="prefs_user_interface_appearance">المظهر</string>
+    <string name="prefs_user_interface_behavior">السلوك</string>
+    <string name="prefs_animateMoves_title">تحريك النقلات</string>
+    <string name="prefs_animateMoves_summary">عرض حركة القطع بشكل متحرك</string>
+    <string name="prefs_autoScrollTitle_title">تمرير شريط العنوان</string>
+    <string name="prefs_autoScrollTitle_summary">تمرير شريط العنوان تلقائيًا إذا كانت أسماء اللاعبين طويلة جدًا</string>
+    <string name="prefs_quickMoveInput_title">إدخال سريع للنقلات</string>
+    <string name="prefs_quickMoveInput_summary">يمكن لمس مربعي البداية والنهاية بأي ترتيب. تُلعب النقلة فور تحديدها بشكل فريد.</string>
+    <string name="prefs_moveSoundEnabled_title">صوت النقلة</string>
+    <string name="prefs_moveSoundEnabled_summary">تشغيل صوت عندما ينفّذ الحاسوب نقلة</string>
+    <string name="prefs_moveAnnounceType_title">نطق النقلات</string>
+    <string name="prefs_moveAnnounceType_summary">النطق عندما ينفّذ الحاسوب نقلة</string>
+    <string name="prefs_vibrateEnabled_title">تفعيل الاهتزاز</string>
+    <string name="prefs_vibrateEnabled_summary">الاهتزاز عندما ينفّذ الحاسوب نقلة</string>
+    <string name="prefs_fullScreenMode_title">وضع ملء الشاشة</string>
+    <string name="prefs_fullScreenMode_summary">وضع ملء الشاشة يُخفي شريط الحالة</string>
+    <string name="prefs_wakeLock_title">تعطيل مهلة إطفاء الشاشة</string>
+    <string name="prefs_drawSquareLabels_title">تسميات المربعات</string>
+    <string name="prefs_drawSquareLabels_summary">عرض تسميات المربعات: a–h و 1–8</string>
+    <string name="prefs_dragMoveEnabled_title">سحب القطع</string>
+    <string name="prefs_dragMoveEnabled_summary">اسحب قطعة لتنفيذ نقلة</string>
+    <string name="prefs_scrollSensitivity_title">سرعة التمرير</string>
+    <string name="prefs_scrollSensitivity_summary">سرعة التمرير للتنقل في المباراة</string>
+    <string name="prefs_invertScrollDirection_title">عكس اتجاه التمرير</string>
+    <string name="prefs_invertScrollDirection_summary">فعّل هذا الخيار إذا شعرت أن التمرير يتحرك في الاتجاه الخاطئ</string>
+    <string name="prefs_scrollGames_title">السحب الأفقي يحمّل مباراة</string>
+    <string name="prefs_scrollGames_summary">عند التفعيل، يؤدي السحب الأفقي على رقعة الشطرنج إلى الانتقال للمباراة التالية/السابقة</string>
+    <string name="prefs_autoScrollMoveList_title">تمرير قائمة النقلات تلقائيًا</string>
+    <string name="prefs_autoScrollMoveList_summary">تمرير قائمة النقلات تلقائيًا إلى وضع الرقعة الحالي</string>
+    <string name="prefs_discardVariations_title">تجاهل التفريعات</string>
+    <string name="prefs_discardVariations_summary">حذف النقلات غير الرئيسية من قائمة النقلات</string>
+    <string name="prefs_leftHanded_title">وضع الأعسر</string>
+    <string name="prefs_leftHanded_summary">عناصر التحكم على الجانب الأيسر في الوضع الأفقي</string>
+    <string name="prefs_squareSelectType_title">تحديد المربعات</string>
+    <string name="prefs_squareSelectType_summary">التحكم في سلوك تحديد المربعات على رقعة الشطرنج</string>
+    <string name="prefs_language_title">اللغة</string>
+    <string name="prefs_language_summary">لغة واجهة المستخدم</string>
+    <string name="prefs_fontSize_title">حجم النص</string>
+    <string name="prefs_fontSize_summary">حجم الخط لقائمة النقلات ومعلومات المباراة</string>
+    <string name="prefs_largeButtons_title">أزرار كبيرة</string>
+    <string name="prefs_largeButtons_summary">استخدام أزرار كبيرة للتنقل في المباراة وضبط الوضع</string>
+    <string name="prefs_buttonSettings_title">إعداد الأزرار</string>
+    <string name="prefs_buttonSettings_summary">إعداد حجم الأزرار وإجراءاتها.</string>
+    <string name="prefs_button_action_0_title">الإجراء الرئيسي</string>
+    <string name="prefs_button_action_1_title">إجراء القائمة 1</string>
+    <string name="prefs_button_action_2_title">إجراء القائمة 2</string>
+    <string name="prefs_button_action_3_title">إجراء القائمة 3</string>
+    <string name="prefs_button_action_4_title">إجراء القائمة 4</string>
+    <string name="prefs_button_action_5_title">إجراء القائمة 5</string>
+    <string name="prefs_button_action_6_title">إجراء القائمة 6</string>
+    <string name="prefs_custom_button_1">زر مخصص 1</string>
+    <string name="prefs_custom_button_2">زر مخصص 2</string>
+    <string name="prefs_custom_button_3">زر مخصص 3</string>
+    <string name="prefs_custom_button_4">زر مخصص 4</string>
+    <string name="prefs_custom_button_5">زر مخصص 5</string>
+    <string name="prefs_custom_button_6">زر مخصص 6</string>
+    <string name="prefs_custom_button_7">زر مخصص 7</string>
+    <string name="prefs_custom_button_8">زر مخصص 8</string>
+    <string name="prefs_custom_button_9">زر مخصص 9</string>
+    <string name="prefs_custom_button_10">زر مخصص 10</string>
+    <string name="buttonDesc_custom1">@string/prefs_custom_button_1</string>
+    <string name="buttonDesc_custom2">@string/prefs_custom_button_2</string>
+    <string name="buttonDesc_custom3">@string/prefs_custom_button_3</string>
+    <string name="buttonDesc_custom4">@string/prefs_custom_button_4</string>
+    <string name="buttonDesc_custom5">@string/prefs_custom_button_5</string>
+    <string name="buttonDesc_custom6">@string/prefs_custom_button_6</string>
+    <string name="buttonDesc_custom7">@string/prefs_custom_button_7</string>
+    <string name="buttonDesc_custom8">@string/prefs_custom_button_8</string>
+    <string name="buttonDesc_custom9">@string/prefs_custom_button_9</string>
+    <string name="buttonDesc_custom10">@string/prefs_custom_button_10</string>
+    <string name="prefs_colors_title">إعدادات الألوان</string>
+    <string name="press_color_to_apply">اضغط على اللون لتطبيقه</string>
+    <string name="prefs_colors_summary">تغيير الألوان منفردة</string>
+    <string name="prefs_chess_board">رقعة الشطرنج</string>
+    <string name="prefs_color_brightSquare_title">المربعات الفاتحة</string>
+    <string name="prefs_color_darkSquare_title">المربعات الداكنة</string>
+    <string name="prefs_color_selectedSquare_title">المربع المحدد</string>
+    <string name="prefs_color_brightPiece_title">القطع البيضاء</string>
+    <string name="prefs_color_darkPiece_title">القطع السوداء</string>
+    <string name="prefs_color_arrow0_title">السهم 1</string>
+    <string name="prefs_color_arrow1_title">السهم 2</string>
+    <string name="prefs_color_arrow2_title">السهم 3</string>
+    <string name="prefs_color_arrow3_title">السهم 4</string>
+    <string name="prefs_color_arrow4_title">السهم 5</string>
+    <string name="prefs_color_arrow5_title">السهم 6</string>
+    <string name="prefs_color_arrow6_title">السهم 7</string>
+    <string name="prefs_color_arrow7_title">السهم 8</string>
+    <string name="prefs_color_squareLabel_title">تسميات المربعات</string>
+    <string name="prefs_color_decoration_title">تلميحات جداول النهايات</string>
+    <string name="prefs_move_list">قائمة النقلات</string>
+    <string name="prefs_color_currentMove_title">النقلة الحالية</string>
+    <string name="prefs_color_pgnComment_title">التعليقات</string>
+    <string name="prefs_color_fontForeground_title">الخط</string>
+    <string name="prefs_color_generalBackground_title">الخلفية</string>
+    <string name="prefs_other">أخرى</string>
+    <string name="prefs_bookSettings_title">إعدادات كتاب الافتتاحيات</string>
+    <string name="prefs_bookSettings_summary">إعدادات استخدام كتاب الافتتاحيات</string>
+    <string name="prefs_bookMaxLength_title">طول الكتاب</string>
+    <string name="prefs_bookMaxLength_summary">أقصى طول لخط الكتاب</string>
+    <string name="prefs_bookPreferMainLines_title">تفضيل الخطوط الرئيسية</string>
+    <string name="prefs_bookPreferMainLines_summary">تفضيل نقلات الكتاب المعلَّمة كنقلات رئيسية</string>
+    <string name="prefs_bookTournamentMode_title">وضع البطولة</string>
+    <string name="prefs_bookTournamentMode_summary">تجاهل النقلات المعلَّمة بأنها غير مخصصة للعب البطولات</string>
+    <string name="prefs_bookRandom_title">عشوائية الكتاب</string>
+    <string name="prefs_bookFile_title">اسم ملف الكتاب</string>
+    <string name="prefs_bookFile_summary">ملف كتاب بصيغة Polyglot أو ABK أو CTG في مجلد DroidFish على بطاقة SD</string>
+    <string name="prefs_pgnSettings_title">إعدادات PGN</string>
+    <string name="prefs_pgnSettings_summary">إعدادات استيراد وتصدير بيانات تدوين المباريات المحمول (PGN)</string>
+    <string name="prefs_pgn_viewer">عارض PGN</string>
+    <string name="prefs_viewVariations_title">التفريعات</string>
+    <string name="prefs_viewVariations_summary">تضمين النقلات غير الرئيسية</string>
+    <string name="prefs_viewComments_title">التعليقات</string>
+    <string name="prefs_viewComments_summary">تضمين التعليقات التي كتبها المستخدم</string>
+    <string name="prefs_viewNAG_title">الشروح</string>
+    <string name="prefs_viewNAG_summary">تضمين رموز الشرح الرقمية (NAGs)، مثل ! و ?</string>
+    <string name="prefs_viewHeaders_title">الترويسات</string>
+    <string name="prefs_viewHeaders_summary">إظهار أسطر ترويسة PGN</string>
+    <string name="prefs_showVariationLine_title">إظهار التفريعات الحالية</string>
+    <string name="prefs_showVariationLine_summary">إظهار التفريعات الحالية في منطقة الحالة</string>
+    <string name="prefs_viewPieceType_title">أسماء القطع</string>
+    <string name="prefs_viewPieceType_summary">التحكم في طريقة عرض أسماء قطع الشطرنج</string>
+    <string name="prefs_viewPieceSet_title">مجموعة القطع</string>
+    <string name="prefs_viewPieceSet_summary">اختيار مجموعة قطع الشطرنج</string>
+    <string name="prefs_blindMode_title">وضع اللعب المعصوب</string>
+    <string name="prefs_blindMode_summary">إظهار رقعة فارغة بدلًا من القطع</string>
+    <string name="prefs_pgn_import">استيراد PGN</string>
+    <string name="prefs_importVariations_title">التفريعات</string>
+    <string name="prefs_importVariations_summary">تضمين النقلات غير الرئيسية</string>
+    <string name="prefs_importComments_title">التعليقات</string>
+    <string name="prefs_importComments_summary">تضمين التعليقات التي كتبها المستخدم</string>
+    <string name="prefs_importNAG_title">الشروح</string>
+    <string name="prefs_importNAG_summary">تضمين رموز الشرح الرقمية (NAGs)، مثل ! و ?</string>
+    <string name="prefs_pgn_export">تصدير PGN</string>
+    <string name="prefs_exportVariations_title">التفريعات</string>
+    <string name="prefs_exportVariations_summary">تضمين النقلات غير الرئيسية</string>
+    <string name="prefs_exportComments_title">التعليقات</string>
+    <string name="prefs_exportComments_summary">تضمين التعليقات التي كتبها المستخدم</string>
+    <string name="prefs_exportNAG_title">الشروح</string>
+    <string name="prefs_exportNAG_summary">تضمين رموز الشرح الرقمية (NAGs)، مثل ! و ?</string>
+    <string name="prefs_exportPlayerAction_title">إجراءات اللاعب</string>
+    <string name="prefs_exportPlayerAction_summary">تضمين معلومات عن إجراءات التعادل والاستسلام</string>
+    <string name="prefs_exportTime_title">الساعة</string>
+    <string name="prefs_exportTime_summary">تضمين معلومات الوقت لكل نقلة</string>
+    <string name="prefs_egtbSettings_title">جداول النهايات</string>
+    <string name="prefs_tbHints_title">إظهار التلميحات</string>
+    <string name="prefs_tbHints_summary">عند لمس قطعة، إظهار قيمة جداول النهايات لجميع النقلات الممكنة لتلك القطعة</string>
+    <string name="prefs_tbHintsEdit_title">تلميحات تحرير الرقعة</string>
+    <string name="prefs_tbHintsEdit_summary">عند لمس قطعة في وضع تحرير الرقعة، إظهار قيمة جداول النهايات لجميع المواضع البديلة الممكنة لتلك القطعة</string>
+    <string name="prefs_tbRootProbe_title">الاستعلام عند الجذر</string>
+    <string name="prefs_tbRootProbe_summary">استبعاد النقلات غير المثلى قبل بدء البحث</string>
+    <string name="prefs_tbEngineProbe_title">استعلام المحرك</string>
+    <string name="prefs_tbEngineProbe_summary">تفعيل استعلام جداول النهايات في المحرك عند دعمه</string>
+    <string name="prefs_gtbPath_title">مجلد GTB</string>
+    <string name="prefs_gtbPath_summary">المجلد المثبت فيه جداول Gaviota. اتركه فارغًا لاستخدام المجلد الافتراضي</string>
+    <string name="prefs_gtbPathNet_title">مجلد GTB الشبكي</string>
+    <string name="prefs_gtbPathNet_summary">مجلد جداول Gaviota المثبتة للمحركات الشبكية.</string>
+    <string name="prefs_rtbPath_title">مجلد Syzygy</string>
+    <string name="prefs_rtbPath_summary">المجلد المثبت فيه جداول Syzygy. اتركه فارغًا لاستخدام المجلد الافتراضي</string>
+    <string name="prefs_rtbPathNet_title">مجلد Syzygy الشبكي</string>
+    <string name="prefs_rtbPathNet_summary">مجلد جداول Syzygy المثبتة للمحركات الشبكية.</string>
+    <string name="prefs_guideShowOnStart_title">دليل البدء</string>
+    <string name="prefs_guideShowOnStart_summary">إظهار دليل البدء عند تشغيل البرنامج في المرة القادمة.</string>
+    <string name="tour_leftMenu_title">القائمة اليسرى</string>
+    <string name="tour_leftMenu_desc">لفتح القائمة اليسرى، انقر على الجانب الأيسر من شريط العنوان أو اسحب من الجانب الأيسر للشاشة نحو الجانب الأيمن.</string>
+    <string name="tour_rightMenu_title">القائمة اليمنى</string>
+    <string name="tour_rightMenu_desc">لفتح القائمة اليمنى، انقر على الجانب الأيمن من شريط العنوان أو اسحب من الجانب الأيمن للشاشة نحو الجانب الأيسر.</string>
+    <string name="tour_chessBoard_title">رقعة الشطرنج</string>
+    <string name="tour_chessBoard_desc">المس رقعة الشطرنج مطولًا لفتح قائمة الأدوات.</string>
+    <string name="tour_buttons_title">الأزرار</string>
+    <string name="tour_buttons_desc">انقر على زر لتنفيذ إجرائه. المس الزر مطولًا لفتح قائمة تحتوي على الإجراءات الثانوية. لإعداد إجراءات الأزرار انتقل إلى القائمة اليسرى &gt; الإعدادات &gt; السلوك &gt; إعداد الأزرار.</string>
+    <string name="tour_moveList_title">قائمة النقلات</string>
+    <string name="tour_moveList_desc">انقر على نقلة في قائمة النقلات لضبط رقعة الشطرنج على الوضع المقابل. المس قائمة النقلات مطولًا لفتح قائمة تحرير المباراة.</string>
+    <string name="tour_analysis_title">معلومات التحليل</string>
+    <string name="tour_analysis_desc">أثناء تفكير المحرك، المس معلومات التحليل مطولًا لفتح قائمة التحليل.</string>
+    <string name="buttonDesc_mode">زر الوضع</string>
+    <string name="buttonDesc_back">زر الرجوع</string>
+    <string name="buttonDesc_forward">زر التقدّم</string>
+    <string-array name="viewPieceType_texts">
+        <item>أحرف إنجليزية</item>
+        <item>أحرف اللغة المحلية</item>
+        <item>تدوين بالرموز</item>
+    </string-array>
+    <string-array name="engine_hash_texts">
+        <item>16 ميغابايت</item>
+        <item>32 ميغابايت</item>
+        <item>64 ميغابايت</item>
+        <item>128 ميغابايت</item>
+        <item>256 ميغابايت</item>
+        <item>512 ميغابايت</item>
+        <item>1024 ميغابايت</item>
+        <item>2048 ميغابايت</item>
+        <item>4096 ميغابايت</item>
+        <item>8192 ميغابايت</item>
+        <item>16384 ميغابايت</item>
+    </string-array>
+    <string-array name="moves_per_session_texts">
+        <item>المباراة كاملة</item>
+        <item>نقلة واحدة</item>
+        <item>10 نقلات</item>
+        <item>20 نقلة</item>
+        <item>30 نقلة</item>
+        <item>40 نقلة</item>
+        <item>50 نقلة</item>
+        <item>60 نقلة</item>
+    </string-array>
+    <string-array name="time_control_texts">
+        <item>15 ثانية</item>
+        <item>30 ثانية</item>
+        <item>دقيقة واحدة</item>
+        <item>دقيقتان</item>
+        <item>3 دقائق</item>
+        <item>5 دقائق</item>
+        <item>10 دقائق</item>
+        <item>15 دقيقة</item>
+        <item>30 دقيقة</item>
+        <item>45 دقيقة</item>
+        <item>60 دقيقة</item>
+        <item>90 دقيقة</item>
+        <item>120 دقيقة</item>
+    </string-array>
+    <string-array name="time_increment_texts">
+        <item>0 ث</item>
+        <item>1 ث</item>
+        <item>2 ث</item>
+        <item>3 ث</item>
+        <item>4 ث</item>
+        <item>5 ث</item>
+        <item>10 ث</item>
+        <item>12 ث</item>
+        <item>15 ث</item>
+        <item>30 ث</item>
+        <item>60 ث</item>
+    </string-array>
+    <string-array name="autoDelay_texts">
+        <item>0.5 ث</item>
+        <item>1 ث</item>
+        <item>2 ث</item>
+        <item>3 ث</item>
+        <item>5 ث</item>
+        <item>10 ث</item>
+        <item>15 ث</item>
+        <item>30 ث</item>
+        <item>60 ث</item>
+    </string-array>
+    <string-array name="squareSelectType_texts">
+        <item>ثابت</item>
+        <item>تبديل</item>
+    </string-array>
+    <string-array name="language_texts">
+        <item>افتراضي النظام</item>
+        <item>الإنجليزية</item>
+        <item>البيلاروسية</item>
+        <item>الصينية المبسطة</item>
+        <item>الألمانية</item>
+        <item>الإسبانية</item>
+        <item>الفرنسية</item>
+        <item>الإيطالية</item>
+        <item>الكورية</item>
+        <item>الهولندية</item>
+        <item>البولندية</item>
+        <item>البرتغالية</item>
+        <item>الروسية</item>
+        <item>التركية</item>
+        <item>الأوكرانية</item>
+        <item>العربية</item>
+    </string-array>
+    <string-array name="language_values">
+        <item>default</item>
+        <item>en</item>
+        <item>be</item>
+        <item>zh_CN</item>
+        <item>de</item>
+        <item>es</item>
+        <item>fr</item>
+        <item>it</item>
+        <item>ko</item>
+        <item>nl</item>
+        <item>pl</item>
+        <item>pt</item>
+        <item>ru</item>
+        <item>tr</item>
+        <item>uk</item>
+        <item>ar</item>
+    </string-array>
+    <string-array name="font_size_texts">
+        <item>صغير</item>
+        <item>متوسط</item>
+        <item>كبير</item>
+        <item>أكبر</item>
+    </string-array>
+    <string-array name="ecoHints_texts">
+        <item>إيقاف</item>
+        <item>تلقائي</item>
+        <item>دائمًا</item>
+    </string-array>
+    <string-array name="thinking_arrows_texts">
+        <item>بدون أسهم</item>
+        <item>سهم واحد كحد أقصى</item>
+        <item>سهمان كحد أقصى</item>
+        <item>3 أسهم كحد أقصى</item>
+        <item>4 أسهم كحد أقصى</item>
+        <item>5 أسهم كحد أقصى</item>
+        <item>6 أسهم كحد أقصى</item>
+        <item>7 أسهم كحد أقصى</item>
+        <item>8 أسهم كحد أقصى</item>
+    </string-array>
+    <string-array name="scroll_sensitivity_texts">
+        <item>إيقاف</item>
+        <item>الأبطأ</item>
+        <item>بطيء</item>
+        <item>عادي</item>
+        <item>سريع</item>
+        <item>الأسرع</item>
+    </string-array>
+    <string-array name="book_line_length_texts">
+        <item>5 نقلات</item>
+        <item>10 نقلات</item>
+        <item>15 نقلة</item>
+        <item>20 نقلة</item>
+        <item>30 نقلة</item>
+        <item>50 نقلة</item>
+        <item>غير محدود</item>
+    </string-array>
+    <string-array name="button_action_texts">
+        <item>معطّل</item>
+        <item>@string/flip_board</item>
+        <item>@string/toggle_analysis</item>
+        <item>@string/option_force_computer_move</item>
+        <item>@string/toggle_show_thinking</item>
+        <item>@string/toggle_book_hints</item>
+        <item>@string/toggle_tb_hints</item>
+        <item>@string/toggle_pgn_variations</item>
+        <item>@string/toggle_pgn_comments</item>
+        <item>@string/toggle_pgn_headers</item>
+        <item>@string/toggle_large_buttons</item>
+        <item>@string/toggle_blind_mode</item>
+        <item>@string/toggle_arrows</item>
+        <item>@string/load_last_file</item>
+        <item>@string/load_game</item>
+        <item>@string/select_engine</item>
+        <item>@string/engine_options</item>
+    </string-array>
+    <string-array name="move_announce_type_texts">
+        <item>إيقاف</item>
+        <item>نطق بالإنجليزية</item>
+        <item>نطق بالألمانية</item>
+        <item>نطق بالإسبانية</item>
+    </string-array>
+    <string name="prefs_lichessApiToken_title">رمز Lichess API</string>
+    <string name="prefs_lichessApiToken_summary">رمز الوصول الشخصي من lichess.org/account/oauth/token (مطلوب للمستكشف)</string>
+    <string name="prefs_lichessExplorer_title">مستكشف افتتاحيات Lichess</string>
+    <string name="prefs_lichessExplorer_summary">استخدام قاعدة بيانات Lichess عبر الإنترنت لنقلات الافتتاح. يتطلب رمز API أعلاه.</string>
+    <string name="prefs_lichessExplorerDb_title">قاعدة بيانات المستكشف</string>
+    <string name="prefs_lichessExplorerDb_summary">اختر قاعدة بيانات المباريات المراد الاستعلام منها</string>
+    <string name="prefs_lichessPlayerName_title">اسم مستخدم Lichess</string>
+    <string name="prefs_lichessPlayerName_summary">اسم مستخدمك في Lichess (لقاعدة بيانات اللاعب)</string>
+    <string name="configure_engine_uci_options">إعداد المحرك الشبكي</string>
+    <string name="engine_activated_toast">تم تفعيل المحرك. استخدم \u2018ضبط الخيارات\u2019 بعد الاتصال.</string>
+    <string name="engine_connecting_toast">لا يزال المحرك يتصل. جرّب \u2018ضبط الخيارات\u2019 عندما يصبح جاهزًا.</string>
+    <string name="net_engine_setup_guide">دليل الإعداد</string>
+    <string name="net_setup_guide_text">تتيح المحركات الشبكية لـ DroidFish الاتصال بمحرك شطرنج يعمل على حاسوب آخر (PC أو Mac أو خادم) عبر شبكتك المحلية أو الإنترنت.\n\n\u25B6 ما تحتاجه:\n\u2022 حاسوب يشغّل Chess-UCI-Server (Python)\n\u2022 محرك شطرنج UCI مثبت على ذلك الحاسوب (مثل Stockfish)\n\u2022 أن يكون الجهازان على الشبكة نفسها، أو عنوان IP عام / إعادة توجيه منفذ\n\n\u25B6 بدء سريع:\n1. نزّل Chess-UCI-Server من:\n   github.com/vidar808/Chess-UCI-Server_Droidfish\n2. اضبط config.json بمسار المحرك ومنفذ (مثل 8001)\n3. شغّل: python chess.py\n4. في DroidFish، انقر \u201Cخادم جديد\u201D\n5. أدخل عنوان IP للخادم والمنفذ\n6. انقر \u201Cاختبار الاتصال\u201D للتحقق\n\n\u25B6 الجدار الناري:\nيجب فتح المنفذ المُعدّ في جدار الحماية على حاسوبك. يستمع الخادم على منفذ TCP واحد لكل محرك.\n\u2022 Windows: netsh advfirewall firewall add rule name=\"Chess UCI\" dir=in action=allow protocol=TCP localport=8001\n\u2022 Linux: sudo ufw allow 8001/tcp\n\u2022 macOS: أضف استثناءً في إعدادات النظام \u2192 الشبكة \u2192 جدار الحماية\n\n\u25B6 مزايا اختيارية:\n\u2022 تشفير TLS \u2014 يشفّر كل حركة البيانات بين التطبيق والخادم\n\u2022 المصادقة بالرمز \u2014 تمنع الاتصالات غير المصرح بها\n\u2022 الإقران برمز QR \u2014 امسح رمز QR لملء إعدادات الاتصال تلقائيًا\n\u2022 اكتشاف mDNS \u2014 انقر \u201Cاكتشاف\u201D للعثور على الخوادم في شبكتك المحلية\n\n\u25B6 استكشاف الأخطاء:\n\u2022 \"Connection refused\" \u2014 تحقق من أن الخادم يعمل وأن المنفذ صحيح\n\u2022 \"Unknown host\" \u2014 تحقق من عنوان IP أو اسم المضيف\n\u2022 \"Connection timed out\" \u2014 تحقق من قواعد الجدار الناري ومن أن الجهازين على الشبكة نفسها\n\u2022 \"Auth failed\" \u2014 تحقق من تطابق رمز المصادقة مع إعدادات الخادم</string>
+    <string name="net_config_port_hint">قد تحتاج إلى فتح هذا المنفذ في الجدار الناري</string>
+    <string name="net_config_host_hint">مثل 192.168.1.100 أو my-server.local</string>
+    <string name="auth_failed">فشلت المصادقة</string>
+    <string name="auth_required_mismatch">يتطلب الخادم مصادقة ولكن لم تُعدّ أي مصادقة. أعد مسح رمز QR.</string>
+    <string name="use_tls">استخدام تشفير TLS</string>
+    <string name="auth_token">رمز المصادقة</string>
+    <string name="auth_token_hint">اتركه فارغًا لعدم استخدام المصادقة</string>
+    <string name="scan_qr_code">مسح رمز QR</string>
+    <string name="qr_scan_failed">فشل مسح رمز QR أو أُلغي</string>
+    <string name="qr_invalid_payload">رمز QR غير صالح (ليس رمز chess-uci-server)</string>
+    <string name="qr_engines_found">عُثر على %1$d محرك/محركات على %2$s</string>
+    <string name="qr_camera_permission">إذن الكاميرا مطلوب لمسح رموز QR</string>
+    <string name="discover_servers">اكتشاف</string>
+    <string name="discovering_servers">جارٍ البحث عن خوادم...</string>
+    <string name="no_servers_found">لم يُعثر على خوادم في الشبكة المحلية</string>
+    <string name="select_discovered_engine">اختيار المحرك</string>
+    <string name="quick_play">لعب سريع</string>
+    <string name="quick_play_title">لعب سريع</string>
+    <string name="play_as">اللعب بـ</string>
+    <string name="engine_strength">قوة المحرك</string>
+    <string name="time_control_label">التحكم بالوقت</string>
+    <string name="start_game">بدء المباراة</string>
+    <string name="net_config_section_discovery">الاكتشاف</string>
+    <string name="net_config_section_connection">الاتصال</string>
+    <string name="net_config_section_security">الأمان</string>
+    <string name="net_config_security_method">الطريقة</string>
+    <string name="net_config_psk_key">مفتاح PSK</string>
+    <string name="net_config_fingerprint">بصمة الشهادة</string>
+    <string name="net_config_test_connection">اختبار الاتصال</string>
+    <string name="net_config_save">حفظ</string>
+    <string name="net_config_test_success">تم الاتصال بـ %1$s خلال %2$d مللي ثانية</string>
+    <string name="net_config_test_auth_failed">فشلت المصادقة</string>
+    <string name="net_config_test_timeout">انتهت مهلة الاتصال</string>
+    <string name="net_config_test_timeout_hint">تحقق من أن الخادم يعمل وأن المنفذ %s مفتوح في الجدار الناري</string>
+    <string name="net_config_test_refused">رُفض الاتصال</string>
+    <string name="net_config_test_tls_failed">فشلت مصافحة TLS</string>
+    <string name="net_config_test_unknown_host">مضيف غير معروف: %s</string>
+    <string name="net_config_test_no_uci">لا توجد استجابة UCI من المحرك</string>
+    <string name="net_config_test_error">خطأ في الاتصال: %s</string>
+    <string name="net_config_configure_all">إعداد الكل</string>
+    <string name="net_config_select_engines">اختر المحركات المراد إعدادها</string>
+    <string name="net_config_engines_added">أُضيف %d محرك/محركات</string>
+    <string name="net_config_auth_none">بدون</string>
+    <string name="net_config_auth_token">TLS + رمز</string>
+    <string name="net_config_auth_psk">PSK</string>
+    <string name="net_config_fingerprint_mismatch">عدم تطابق بصمة الشهادة</string>
+    <string name="net_config_title">إعداد الخادم الشبكي</string>
+    <string name="net_config_import_file">استيراد ملف اتصال</string>
+    <string name="net_config_not_chessuci">ليس ملف ‎.chessuci</string>
+    <string name="prefs_gambitArrows_title">ألوان أسهم الغامبيت</string>
+    <string name="prefs_gambitArrows_summary">إظهار نقلات الغامبيت في الكتاب بألوان أسهم مميزة</string>
+    <string name="welcome_title">مرحبًا بك في DroidFish</string>
+    <string name="welcome_message">للمساعدة في البدء، افتح القائمة اليسرى (اسحب من الحافة اليسرى أو انقر على الجانب الأيسر من شريط العنوان) واختر \"حول\" للحصول على نصائح ورابط إلى الدليل الكامل.</string>
+    <string name="welcome_dismiss">فهمت</string>
+    <string name="buttonDesc_flip">قلب الرقعة</string>
+    <string name="option_opening_explorer">مستكشف الافتتاحيات</string>
+    <string name="opening_explorer_title">مستكشف الافتتاحيات</string>
+    <string name="explorer_loading">جارٍ التحميل\u2026</string>
+    <string name="explorer_no_data">لم يُعثر على مباريات لهذا الوضع</string>
+    <string name="explorer_api_token_required">رمز Lichess API مطلوب. اضبطه من الإعدادات ← إعدادات كتاب الافتتاحيات.</string>
+    <string name="explorer_player_name_required">اضبط اسم مستخدم Lichess من الإعدادات \u2192 كتاب الافتتاحيات لاستخدام قاعدة بيانات اللاعب</string>
+    <string name="explorer_db_masters">الأساتذة</string>
+    <string name="explorer_db_lichess">Lichess</string>
+    <string name="explorer_db_player">اللاعب</string>
+    <string name="explorer_hdr_move">النقلة</string>
+    <string name="explorer_hdr_games">المباريات</string>
+    <string name="explorer_hdr_wdb">أبيض / تعادل / أسود</string>
+    <string name="invalid_connection_file">ملف اتصال غير صالح</string>
+    <string name="engines_imported">تم استيراد %d محرك/محركات</string>
+    <string name="import_failed">تعذّر استيراد ملف الاتصال</string>
+    <string name="connecting_via_lan">جارٍ الاتصال عبر الشبكة المحلية</string>
+    <string name="connecting_via_upnp">جارٍ الاتصال عبر UPnP</string>
+    <string name="connecting_via_relay">جارٍ الاتصال عبر خادم الترحيل</string>
+    <string name="connecting_via_mdns">جارٍ الاتصال عبر اكتشاف mDNS</string>
+    <string name="engine_not_available">المحرك غير متاح على الخادم: %s</string>
+    <string name="fetch_engines">جلب المحركات</string>
+    <string name="select_server_engine">اختيار محرك الخادم</string>
+    <string name="server_engine_selected">محرك الخادم: %s</string>
+    <string name="no_engine_selection">لا يدعم الخادم اختيار المحرك</string>
+    <string-array name="lichess_explorer_db_texts">
+        <item>الأساتذة (مباريات الرقعة 2200+ FIDE)</item>
+        <item>Lichess (مباريات عبر الإنترنت)</item>
+        <item>اللاعب (المخزون الشخصي)</item>
+    </string-array>
+    <string name="previous_crash_report">تقرير الانهيار السابق</string>
+    <string name="qr_scanner_not_available">ماسح QR غير متاح. ثبّت تطبيق Barcode Scanner.</string>
+    <string name="engine_not_responding">المحرك لا يستجيب - لا مخرجات بعد 30 ثانية. المسار: %1$s</string>
+    <string name="engine_startup_failed">فشل تشغيل المحرك: %1$s</string>
+    <string name="quick_play_elo_label">التصنيف ELO: %1$d</string>
+    <string name="resource_downloads_title">تحميلات الموارد</string>
+    <string name="resource_tab_engines">المحركات</string>
+    <string name="resource_tab_opening_books">كتب الافتتاحيات</string>
+    <string name="resource_tab_pgn">كتب الـ PGN</string>
+    <string name="resource_tab_endgames">كتب النهايات</string>
+    <string name="resource_download">تنزيل</string>
+    <string name="resource_redownload">إعادة تنزيل</string>
+    <string name="resource_builtin">مضمّن</string>
+    <string name="resource_installed">مثبّت</string>
+    <string name="resource_downloading">جاري التنزيل…</string>
+    <string name="resource_download_ok">اكتمل التنزيل</string>
+    <string name="resource_download_failed">فشل التنزيل: %1$s</string>
+    <string name="prefs_backup_category">النسخ الاحتياطي</string>
+    <string name="prefs_export_settings_title">تصدير الإعدادات</string>
+    <string name="prefs_export_settings_summary">حفظ التفضيلات الحالية في ملف JSON</string>
+    <string name="prefs_import_settings_title">استعادة الإعدادات</string>
+    <string name="prefs_import_settings_summary">تحميل التفضيلات من ملف مُصدَّر سابقًا</string>
+    <string name="settings_exported">تم تصدير الإعدادات</string>
+    <string name="settings_imported">تم استعادة الإعدادات (%1$d مفتاح)</string>
+    <string name="settings_export_failed">فشل التصدير: %1$s</string>
+    <string name="settings_import_failed">فشل الاستعادة: %1$s</string>
+    <string name="explorer_html_header">المستكشف</string>
+    <string name="explorer_html_games">مباراة</string>
+    <string-array name="quick_play_time_labels">
+        <item>دقيقة واحدة (Bullet)</item>
+        <item>3 دقائق (Blitz)</item>
+        <item>5 دقائق (Blitz)</item>
+        <item>10 دقائق (Rapid)</item>
+        <item>15+10 (Rapid)</item>
+        <item>30 دقيقة (Classical)</item>
+        <item>بدون حد زمني</item>
+    </string-array>
+    <string name="resource_builtin_engine">مضمّن في التطبيق</string>
+    <string name="resource_all_games">جميع الأدوار</string>
+    <string name="resource_folder">مجلد الحفظ: %1$s</string>
+    <string name="resource_download_from_url">تنزيل من رابط…</string>
+    <string name="resource_from_url_help">أدخل رابطًا مباشرًا. تُفك ملفات zip/tar تلقائيًا داخل مجلد هذا التبويب.</string>
+    <string name="resource_invalid_url">رابط غير صالح</string>
+    <string name="resource_use_engine">استخدامه كمحرك</string>
+    <string name="resource_use_book">استخدامه ككتاب افتتاحيات</string>
+    <string name="resource_open_pgn">فتح الملف</string>
+    <string name="resource_later">لاحقًا</string>
+    <string name="resource_open_site">فتح الموقع</string>
+    <string name="resource_delete">حذف الملفات المنزّلة</string>
+    <string name="resource_deleted">تم الحذف</string>
+    <string name="resource_saved_to">حُفظ في: %1$s</string>
+    <string name="resource_tb_ready">%1$d من ملفات النهايات جاهزة في %2$s وسيتم استخدامها تلقائيًا.</string>
+    <string name="resource_engine_selected">تم اختيار المحرك: %1$s</string>
+    <string name="resource_book_selected">تم اختيار كتاب الافتتاحيات: %1$s</string>
+    <string name="resource_no_storage">يلزم إذن الوصول إلى التخزين. يرجى السماح لـ DroidFish بالوصول إلى جميع الملفات.</string>
+    <string name="resource_abi_unsupported">لا يوجد تنزيل متاح لمعمارية هذا الجهاز (%1$s)</string>
+    <string name="resource_files_progress">الملف %1$d من %2$d</string>
+    <string name="resource_nothing_extracted">لم يُعثر على ملف صالح في التنزيل</string>
+    <string name="resource_cancelled">أُلغي التنزيل</string>
+    <string name="resource_large_warning">هذا التنزيل كبير (%1$s). هل تريد المتابعة؟</string>
+</resources>
